@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">EventFinder</a>
+            <ul class="nav-links">
+                </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 id="welcome-header">My Dashboard</h1>
+        </div>
+    </header>
+
+    <main class="container dashboard-container">
+        
+        <section class="dashboard-section">
+            <h2>My Bookings</h2>
+            <div id="my-bookings-list" class="list-group">
+                <p>Loading bookings...</p>
+            </div>
+        </section>
+        
+        <section class="dashboard-section">
+            <h2>My Events (as Organizer)</h2>
+            <a href="create-event.html" class="btn btn-secondary">+ Create New Event</a>
+            <div id="my-events-list" class="list-group">
+                <p>Loading events...</p>
+            </div>
+        </section>
+
+    </main>
+
+    
+    <script src="app.js"></script>
+</body>
+</html>
